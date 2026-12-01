@@ -1,0 +1,3 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Thread Group:acc api,125,1218,1140,1368,36.20,80.800%,2.73475,1.10,0.35,410.3
+TOTAL,125,1218,1140,1368,36.20,80.800%,2.73475,1.10,0.35,410.3

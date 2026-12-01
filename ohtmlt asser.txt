@@ -1,0 +1,181 @@
+line 1 column 38 - Warning: meta lacks "content" attribute
+line 1 column 192 - Warning: unknown attribute "property"
+line 1 column 402 - Warning: link lacks "type" attribute
+line 1 column 493 - Warning: unknown attribute "async"
+line 1 column 493 - Warning: <script> lacks "type" attribute
+line 1 column 594 - Warning: unknown attribute "async"
+line 1 column 663 - Warning: unknown attribute "async"
+line 1 column 736 - Warning: unknown attribute "async"
+line 1 column 807 - Warning: unknown attribute "async"
+line 1 column 891 - Warning: img lacks "alt" attribute
+line 1 column 1,157 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,210 - Warning: meta lacks "content" attribute
+line 1 column 1,210 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,234 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,377 - Warning: unknown attribute "property"
+line 1 column 1,377 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,432 - Warning: unknown attribute "property"
+line 1 column 1,432 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,477 - Warning: unknown attribute "property"
+line 1 column 1,477 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,541 - Warning: unknown attribute "property"
+line 1 column 1,541 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,691 - Warning: unknown attribute "property"
+line 1 column 1,691 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,782 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,840 - Warning: unknown attribute "property"
+line 1 column 1,840 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,894 - Warning: unknown attribute "property"
+line 1 column 1,894 - Warning: meta isn't allowed in <body> elements
+line 1 column 1,954 - Warning: meta isn't allowed in <body> elements
+line 1 column 2,019 - Warning: meta isn't allowed in <body> elements
+line 1 column 2,170 - Warning: meta isn't allowed in <body> elements
+line 1 column 2,262 - Warning: <title> isn't allowed in <body> elements
+line 1 column 2,302 - Warning: link isn't allowed in <body> elements
+line 1 column 2,344 - Warning: meta isn't allowed in <body> elements
+line 1 column 2,388 - Warning: unknown attribute "as"
+line 1 column 2,388 - Warning: link isn't allowed in <body> elements
+line 1 column 2,471 - Warning: unknown attribute "data-n-g"
+line 1 column 2,471 - Warning: link lacks "type" attribute
+line 1 column 2,471 - Warning: link isn't allowed in <body> elements
+line 1 column 2,555 - Warning: unknown attribute "as"
+line 1 column 2,555 - Warning: link isn't allowed in <body> elements
+line 1 column 2,638 - Warning: unknown attribute "data-n-p"
+line 1 column 2,638 - Warning: link lacks "type" attribute
+line 1 column 2,638 - Warning: link isn't allowed in <body> elements
+line 1 column 2,722 - Warning: unknown attribute "as"
+line 1 column 2,722 - Warning: link isn't allowed in <body> elements
+line 1 column 2,805 - Warning: unknown attribute "data-n-p"
+line 1 column 2,805 - Warning: link lacks "type" attribute
+line 1 column 2,805 - Warning: link isn't allowed in <body> elements
+line 1 column 2,889 - Warning: unknown attribute "data-n-css"
+line 1 column 2,906 - Warning: trimming empty <noscript>
+line 1 column 2,921 - Warning: unknown attribute "nomodule"
+line 1 column 2,921 - Warning: <script> lacks "type" attribute
+line 1 column 3,032 - Warning: <script> lacks "type" attribute
+line 1 column 3,120 - Warning: <script> lacks "type" attribute
+line 1 column 3,210 - Warning: <script> lacks "type" attribute
+line 1 column 3,295 - Warning: <script> lacks "type" attribute
+line 1 column 3,386 - Warning: <script> lacks "type" attribute
+line 1 column 3,471 - Warning: <script> lacks "type" attribute
+line 1 column 3,556 - Warning: <script> lacks "type" attribute
+line 1 column 3,641 - Warning: <script> lacks "type" attribute
+line 1 column 3,726 - Warning: <script> lacks "type" attribute
+line 1 column 3,811 - Warning: <script> lacks "type" attribute
+line 1 column 3,896 - Warning: <script> lacks "type" attribute
+line 1 column 3,988 - Warning: <script> lacks "type" attribute
+line 1 column 4,077 - Warning: <script> lacks "type" attribute
+line 1 column 4,160 - Warning: </head> isn't allowed in <body> elements
+line 1 column 4,171 - Warning: <body> isn't allowed in <body> elements
+line 1 column 4,337 - Warning: <div> attribute "id" has invalid value "__next"
+line 1 column 4,439 - Error: <nav> is not recognized!
+line 1 column 4,439 - Warning: discarding unexpected <nav>
+line 1 column 4,485 - Warning: img escaping malformed URI reference
+line 1 column 4,485 - Warning: img attribute "width" has invalid value "120px"
+line 1 column 4,485 - Warning: img lacks "alt" attribute
+line 1 column 4,663 - Warning: missing </a> before <div>
+line 1 column 4,663 - Warning: trimming empty <a>
+line 1 column 4,890 - Warning: missing </button> before <div>
+line 1 column 4,890 - Warning: trimming empty <button>
+line 1 column 4,946 - Warning: inserting implicit <button>
+line 1 column 4,946 - Warning: missing </button> before <p>
+line 1 column 4,946 - Warning: trimming empty <button>
+line 1 column 4,970 - Warning: inserting implicit <button>
+line 1 column 4,980 - Warning: discarding unexpected </button>
+line 1 column 4,995 - Warning: discarding unexpected </a>
+line 1 column 5,008 - Warning: missing <li>
+line 1 column 5,039 - Warning: missing </div> before <li>
+line 1 column 5,039 - Warning: inserting implicit <ul>
+line 1 column 5,084 - Warning: missing </span> before <div>
+line 1 column 5,084 - Warning: trimming empty <span>
+line 1 column 5,267 - Warning: discarding unexpected </span>
+line 1 column 5,517 - Warning: missing </button> before <div>
+line 1 column 5,517 - Warning: trimming empty <button>
+line 1 column 5,573 - Warning: inserting implicit <button>
+line 1 column 5,573 - Warning: missing </button> before <p>
+line 1 column 5,573 - Warning: trimming empty <button>
+line 1 column 5,597 - Warning: inserting implicit <button>
+line 1 column 5,607 - Warning: discarding unexpected </button>
+line 1 column 5,627 - Warning: missing </ul> before </div>
+line 1 column 5,638 - Warning: discarding unexpected </nav>
+line 1 column 5,660 - Error: <main> is not recognized!
+line 1 column 5,660 - Warning: discarding unexpected <main>
+line 1 column 6,159 - Warning: trimming empty <div>
+line 1 column 6,170 - Warning: trimming empty <div>
+line 1 column 6,176 - Warning: trimming empty <div>
+line 1 column 6,217 - Warning: trimming empty <h1>
+line 1 column 6,456 - Warning: missing </button> before <div>
+line 1 column 6,456 - Warning: trimming empty <button>
+line 1 column 6,512 - Warning: inserting implicit <button>
+line 1 column 6,512 - Warning: missing </button> before <p>
+line 1 column 6,512 - Warning: trimming empty <button>
+line 1 column 6,536 - Warning: inserting implicit <button>
+line 1 column 6,599 - Warning: inserting implicit <button>
+line 1 column 6,599 - Warning: img lacks "alt" attribute
+line 1 column 6,702 - Warning: discarding unexpected </button>
+line 1 column 6,901 - Warning: missing </button> before <div>
+line 1 column 6,901 - Warning: trimming empty <button>
+line 1 column 6,957 - Warning: inserting implicit <button>
+line 1 column 6,957 - Warning: missing </button> before <p>
+line 1 column 6,957 - Warning: trimming empty <button>
+line 1 column 6,981 - Warning: inserting implicit <button>
+line 1 column 7,046 - Warning: inserting implicit <button>
+line 1 column 7,046 - Warning: img lacks "alt" attribute
+line 1 column 7,149 - Warning: discarding unexpected </button>
+line 1 column 7,626 - Warning: trimming empty <div>
+line 1 column 8,026 - Error: <video> is not recognized!
+line 1 column 8,026 - Warning: discarding unexpected <video>
+line 1 column 8,091 - Error: source is not recognized!
+line 1 column 8,091 - Warning: discarding unexpected source
+line 1 column 8,196 - Warning: discarding unexpected </video>
+line 1 column 8,587 - Warning: img escaping malformed URI reference
+line 1 column 8,587 - Warning: img attribute "width" has invalid value "auto"
+line 1 column 8,856 - Error: <video> is not recognized!
+line 1 column 8,856 - Warning: discarding unexpected <video>
+line 1 column 8,921 - Error: source is not recognized!
+line 1 column 8,921 - Warning: discarding unexpected source
+line 1 column 9,026 - Warning: discarding unexpected </video>
+line 1 column 9,416 - Warning: img escaping malformed URI reference
+line 1 column 9,416 - Warning: img attribute "width" has invalid value "auto"
+InputStream: Doctype given is ""
+InputStream: Document content looks like HTML 4.01 Transitional
+224 warnings, 11 errors were found!
+This document has errors that must be fixed before
+using HTML Tidy to generate a tidied up version.
+It is unlikely that vendor-specific, system-dependent encodings
+work widely enough on the World Wide Web; you should avoid using the 
+specified character encoding, instead you are recommended to
+use named entities, e.g. &trade;.
+Character codes 128 to 159 (U+0080 to U+009F) are not allowed in HTML;
+even if they were, they would likely be unprintable control characters.
+Tidy assumed you wanted to refer to a character with the same byte value in the 
+specified encoding and replaced that reference with the Unicode equivalent.
+Character codes for UTF-8 must be in the range: U+0000 to U+10FFFF.
+The definition of UTF-8 in Annex D of ISO/IEC 10646-1:2000 also
+allows for the use of five- and six-byte sequences to encode
+characters that are outside the range of the Unicode character set;
+those five- and six-byte sequences are illegal for the use of
+UTF-8 as a transformation of Unicode characters. ISO/IEC 10646
+does not allow mapping of unpaired surrogates, nor U+FFFE and U+FFFF
+(but it does allow other noncharacters). For more information please refer to
+http://www.unicode.org/unicode and http://www.cl.cam.ac.uk/~mgk25/unicode.html
+Character codes for UTF-16 must be in the range: U+0000 to U+10FFFF.
+The definition of UTF-16 in Annex C of ISO/IEC 10646-1:2000 does not allow the
+mapping of unpaired surrogates. For more information please refer to
+http://www.unicode.org/unicode and http://www.cl.cam.ac.uk/~mgk25/unicode.html
+URIs must be properly escaped, they must not contain unescaped
+characters below U+0021 including the space character and not
+above U+007E. Tidy escapes the URI for you as recommended by
+HTML 4.01 section B.2.1 and XML 1.0 section 4.2.2. Some user agents
+use another algorithm to escape such URIs and some server-sided
+scripts depend on that. If you want to depend on that, you must
+escape the URI by your own. For more information please refer to
+http://www.w3.org/International/O-URL-and-ident.html
+The alt attribute should be used to give a short description
+of an image; longer descriptions should be given with the
+longdesc attribute which takes a URL linked to the description.
+These measures are needed for people using non-graphical browsers.
+For further advice on how to make your pages accessible
+see "http://www.w3.org/WAI/GL". You may also want to try
+"http://www.cast.org/bobby/" which is a free Web-based
+service for checking URLs for accessibility.
